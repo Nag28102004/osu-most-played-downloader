@@ -2,6 +2,8 @@
 
 A small Python script that fetches your most played beatmapsets from the osu! API and downloads them via public beatmap mirrors.
 
+## WARNING THIS ONLY WORKS ON OSU LAZER 
+
 ## What it does
 
 1. Logs into the osu! API using your OAuth credentials
